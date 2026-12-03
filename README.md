@@ -96,6 +96,11 @@
 
  - [Stepik. Программирование на Python](https://stepik.org/course/67)
  - [Stepik. Adaptive Python](https://stepik.org/course/568)
+ - [Stepik. PROкод: курс по Python для начинающих](https://stepik.org/course/223120)
+ - [Stepik. PROкод: продвинутый курс по Python](https://stepik.org/course/225142)
+ - [Stepik. PROкод: HTTP и REST API на Python для начинающих](https://stepik.org/course/300030)
+ - [Stepik. Python с нуля: Пайтландия. Книга 1](https://stepik.org/course/279318)
+ - [Stepik. Python на практике: Каникулы Багги. Пайтландия](https://stepik.org/course/294049)
  - [Codecademy](https://www.codecademy.com/learn/python)
  - [Code School](https://www.codeschool.com/learn/python)
  - [JetBrains Academy](https://hyperskill.org/onboarding?track=python)
